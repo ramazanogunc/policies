@@ -217,6 +217,6 @@ anlamına gelir.
 
 Gizlilikle ilgili soru, talep veya şikâyetleriniz için:
 
-**E-posta:** [ramazanogunc@hotmail.com](mailto:ramazanogunc@hotmail.com)
+**E-posta:** [swappshq@gmail.com](mailto:swappshq@gmail.com)
 **Geliştirici:** Ramazan Ogunc
 **Uygulama:** Sudoku (`com.ramo.sudoku`)
