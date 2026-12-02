@@ -4,8 +4,8 @@
 **Yürürlük tarihi:** 2 Aralık 2026
 **Uygulama:** Sudoku (Android / iOS)
 **Paket adı:** `com.ramo.sudoku`
-**Geliştirici / Veri Sorumlusu:** Ramazan Ogunc
-**İletişim:** [ramazanogunc@hotmail.com](mailto:ramazanogunc@hotmail.com)
+**Geliştirici / Veri Sorumlusu:** Sw Apps
+**İletişim:** [swappshq@gmail.com](mailto:swappshq@gmail.com)
 
 Bu Gizlilik Politikası, Sudoku uygulamasını ("Uygulama") kullandığınızda hangi
 verilerin işlendiğini, bu verilerin hangi amaçlarla kullanıldığını, kimlerle
@@ -192,7 +192,7 @@ KVKK (Türkiye) ve GDPR (Avrupa Ekonomik Alanı) kapsamında, geçerli olduğu
 - Rızanızı geri çekme
 - Yetkili denetim makamına şikâyette bulunma
 
-Talepleriniz için **ramazanogunc@hotmail.com** adresine yazabilirsiniz.
+Talepleriniz için **swappshq@gmail.com** adresine yazabilirsiniz.
 Cihazınızdaki tüm yerel verileri, cihaz ayarlarından uygulama verilerini
 temizleyerek veya Uygulamayı kaldırarak silebilirsiniz. Firebase tarafındaki
 verilerin silinmesi için de aynı adresten talep gönderebilirsiniz; talebinizi
@@ -218,5 +218,5 @@ anlamına gelir.
 Gizlilikle ilgili soru, talep veya şikâyetleriniz için:
 
 **E-posta:** [swappshq@gmail.com](mailto:swappshq@gmail.com)
-**Geliştirici:** Ramazan Ogunc
+**Geliştirici:** Sw Apps
 **Uygulama:** Sudoku (`com.ramo.sudoku`)
